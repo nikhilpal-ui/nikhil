@@ -1,0 +1,15 @@
+/* src/styles.scss — temporary safe build version */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* fallback brand var (will be overwritten by inline CSS from index.html pickers) */
+:root {
+  --brand-500: #7B5BF0;
+}
+
+/* small helpers instead of theme() */
+.text-brand { color: var(--brand-500) !important; }
+.bg-brand { background-color: var(--brand-500) !important; }
+
+/* your other classes can use Tailwind utilities normally */
